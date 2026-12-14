@@ -1,5 +1,6 @@
 import { ALUMNI_COMPANIES } from "./content";
-import { DepthReveal } from "./depth-reveal";
+import { Reveal } from "./reveal";
+import { StaggerList } from "./stagger-list";
 
 export function Career() {
   return (
@@ -17,24 +18,18 @@ export function Career() {
               and you get to ask them how they got there.
             </p>
           </div>
-          <DepthReveal>
-            <ul aria-label="Companies our alumni work at" className="flex flex-col gap-3">
-              {ALUMNI_COMPANIES.map((company) => (
-                <li
-                  key={company}
-                  className="text-4xl font-semibold tracking-tight text-foreground md:text-5xl"
-                >
-                  {company}
-                </li>
-              ))}
-            </ul>
-          </DepthReveal>
+          <StaggerList
+            items={ALUMNI_COMPANIES}
+            label="Companies our alumni work at"
+            className="flex flex-col gap-3"
+            itemClassName="text-4xl font-semibold tracking-tight text-foreground md:text-5xl"
+          />
         </div>
       </section>
 
       {/* DSA sprints */}
       <section className="bg-brand-dark px-6 py-24 text-primary-foreground md:py-32">
-        <div className="mx-auto max-w-6xl">
+        <Reveal variant="fade" className="mx-auto max-w-6xl">
           <h2 className="max-w-[18ch] text-4xl font-semibold leading-tight tracking-tight text-balance md:text-6xl">
             Stop preparing for technical interviews alone
           </h2>
@@ -43,16 +38,18 @@ export function Career() {
             Instead of grinding LeetCode on your own, you race other students, compare approaches
             and get feedback on your code from your peers.
           </p>
-        </div>
+        </Reveal>
       </section>
 
       {/* Hackathons */}
       <section className="bg-background px-6 py-24 md:py-32">
         <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-12">
-          <h2 className="text-4xl font-semibold leading-tight tracking-tight text-foreground text-balance md:text-5xl lg:col-span-5">
-            Win hackathons with a squad behind you
-          </h2>
-          <div className="lg:col-span-7">
+          <Reveal variant="slide" className="lg:col-span-5">
+            <h2 className="text-4xl font-semibold leading-tight tracking-tight text-foreground text-balance md:text-5xl">
+              Win hackathons with a squad behind you
+            </h2>
+          </Reveal>
+          <Reveal variant="slide" delay={0.15} className="lg:col-span-7">
             <p className="max-w-[56ch] text-lg leading-relaxed text-muted-foreground text-pretty">
               Weekend building sprints where developers and designers team up to take an idea all
               the way to a deployed product. We match you with a team, senior students mentor you
@@ -62,7 +59,7 @@ export function Career() {
               Win or lose, you leave with a live project, a stack you learned under pressure, and
               something better than a list of courses to put on your portfolio.
             </p>
-          </div>
+          </Reveal>
         </div>
       </section>
     </div>
