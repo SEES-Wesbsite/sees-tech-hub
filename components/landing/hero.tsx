@@ -39,7 +39,7 @@ export function HeroSection() {
         <a
           href="#built"
           aria-label="See what members have built"
-          className="relative block aspect-[5/4] [perspective:1600px] lg:col-span-6"
+          className="relative hidden aspect-[5/4] [perspective:1600px] md:block lg:col-span-6"
         >
           <div className="absolute right-0 top-0 w-[78%] [transform:rotateY(-22deg)_rotateX(6deg)_translateZ(-80px)] [transform-origin:100%_50%]">
             <Image
