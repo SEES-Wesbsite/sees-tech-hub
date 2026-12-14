@@ -32,7 +32,7 @@ export function Footer() {
         <div className={styles.join}>
           <h3>Stay connected</h3>
           <p>Keep up with our events, activities, and announcements.</p>
-          <a className={styles.community} href="https://chat.whatsapp.com/JAIc2yFhyqAL30lD3bBXis?s=cl&p=a&mlu=0&ilr=0" target="_blank" rel="noopener noreferrer">Join our WhatsApp community<span className={styles.srOnly}> (opens in a new tab)</span></a>
+          <a className={styles.community} href="https://chat.whatsapp.com/CcZ5qk4j5ZgAubsp9AXfVV?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">Join our WhatsApp community<span className={styles.srOnly}> (opens in a new tab)</span></a>
         </div>
       </div>
       <div className={styles.bottom}><small>© {new Date().getUTCFullYear()} SEES Tech Hub. All rights reserved.</small><span>University of Lagos</span></div>

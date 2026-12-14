@@ -1,7 +1,7 @@
 // Landing page content. Update the numbers here when a project reports new figures.
 
 export const WHATSAPP_URL =
-  "https://chat.whatsapp.com/JAIc2yFhyqAL30lD3bBXis?s=cl&p=a&mlu=0&ilr=0";
+  "https://chat.whatsapp.com/CcZ5qk4j5ZgAubsp9AXfVV?s=cl&p=a&iam=2";
 
 export type Metric = { value: string; label: string };
 

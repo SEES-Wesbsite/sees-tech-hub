@@ -4,7 +4,7 @@ export const scholarshipLinks: Record<'application' | 'linkedin' | 'x' | 'instag
   linkedin: 'https://www.linkedin.com/company/sees-tech-hub/',
   x: 'https://x.com/SEESTechHub',
   instagram: 'https://www.instagram.com/sees_techhub',
-  whatsapp: 'https://chat.whatsapp.com/JAIc2yFhyqAL30lD3bBXis?s=cl&p=a&mlu=0&ilr=0',
+  whatsapp: 'https://chat.whatsapp.com/CcZ5qk4j5ZgAubsp9AXfVV?s=cl&p=a&iam=2',
   // Sign-in is off for now, so new members join through the WhatsApp community.
-  registration: 'https://chat.whatsapp.com/JAIc2yFhyqAL30lD3bBXis?s=cl&p=a&mlu=0&ilr=0',
+  registration: 'https://chat.whatsapp.com/CcZ5qk4j5ZgAubsp9AXfVV?s=cl&p=a&iam=2',
 };
