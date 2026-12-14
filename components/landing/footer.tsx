@@ -19,7 +19,6 @@ export function Footer() {
             <li><Link href="/">Home</Link></li>
             <li><Link href="/datacamp">DataCamp Scholarships</Link></li>
             <li><Link href="/volunteer">Volunteer with us</Link></li>
-            <li><Link href="/login">Member sign in</Link></li>
           </ul>
         </nav>
         <nav aria-label="Follow SEES Tech Hub">

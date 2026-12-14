@@ -1,40 +1,34 @@
 import { LandingNav } from "@/components/landing/landing-nav";
 import { HeroSection } from "@/components/landing/hero";
-import { AlumniPipeline } from "@/components/landing/alumni-pipeline";
-import { HackerArena } from "@/components/landing/hacker-arena";
-import { Hackathons } from "@/components/landing/hackathons";
+import { Projects } from "@/components/landing/projects";
+import { Career } from "@/components/landing/career";
 import { TeamRoster } from "@/components/landing/team-roster";
+import { GetInvolved } from "@/components/landing/get-involved";
 import { Footer } from "@/components/landing/footer";
-import { Loader } from "@/components/ui/loader";
 import type { Metadata } from "next";
 
+const OG_IMAGE =
+  "/api/og/default?title=Navigate%20your%20tech%20career%20as%20a%20student&description=DSA%20sprints%2C%20hackathons%2C%20alumni%20talks%20and%20real%20projects.";
+
 export const metadata: Metadata = {
-  title: "SEES Tech Hub - The Portal for SEES Builders",
+  title: "SEES Tech Hub - Navigate your tech career as a student",
   description:
-    "Join the exclusive portal for SEES builders. Connect with top talent, discover exclusive opportunities, and participate in hackathons at UNILAG.",
-  openGraph: {
-    images: [
-      "/api/og/default?title=The%20Portal%20for%20SEES%20Builders&description=Connect%20with%20top%20talent%20and%20discover%20exclusive%20opportunities.",
-    ],
-  },
-  twitter: {
-    images: [
-      "/api/og/default?title=The%20Portal%20for%20SEES%20Builders&description=Connect%20with%20top%20talent%20and%20discover%20exclusive%20opportunities.",
-    ],
-  },
+    "DSA sprints, hackathons, alumni talks and real projects like SEES Games and Testbench, for SEES students at the University of Lagos.",
+  openGraph: { images: [OG_IMAGE] },
+  twitter: { images: [OG_IMAGE] },
 };
+
 export default function LandingPage() {
   return (
-    <div className="min-h-screen bg-white text-slate-900 overflow-hidden">
+    <div className="min-h-screen overflow-hidden bg-background text-foreground">
       <LandingNav />
       <main>
         <HeroSection />
-        <AlumniPipeline />
-        <HackerArena />
-        <Hackathons />
+        <Projects />
+        <Career />
         <TeamRoster />
+        <GetInvolved />
       </main>
-
       <Footer />
     </div>
   );

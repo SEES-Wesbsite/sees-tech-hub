@@ -1,38 +1,33 @@
-"use client";
-
-import { motion } from "motion/react";
 import Link from "next/link";
 import { Logo } from "@/components/ui/logo";
 
+const LINKS = [
+  { href: "#built", label: "Projects" },
+  { href: "#career", label: "Career" },
+  { href: "#get-involved", label: "Get involved" },
+];
+
 export function LandingNav() {
   return (
-    <motion.nav
-      initial={{ opacity: 0, y: -20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
-      className="absolute top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-6 max-w-7xl mx-auto right-0"
-    >
-      <div className="flex items-center gap-2">
-        <Logo variant="logomark" className="w-10 h-10 text-slate-900" />
-        <span className="text-xl font-serif font-bold tracking-tighter text-slate-900">
-          STH
-        </span>
-      </div>
-      <div className="flex items-center gap-6">
-        <Link
-          href="https://chat.whatsapp.com/JAIc2yFhyqAL30lD3bBXis?s=cl&p=a&mlu=0&ilr=0"
-          target="_blank"
-          className="text-sm font-bold text-slate-500 hover:text-slate-900 transition-colors hidden md:block"
-        >
-          WhatsApp Community
+    <header className="absolute inset-x-0 top-0 z-50">
+      <nav aria-label="Main" className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+        <Link href="/" aria-label="SEES Tech Hub home" className="flex min-h-11 items-center gap-2.5 text-primary-foreground">
+          <Logo variant="logomark" className="h-9 w-9" />
+          <span className="whitespace-nowrap text-lg font-semibold tracking-tight">SEES Tech Hub</span>
         </Link>
-        <Link
-          href="/login"
-          className="px-5 py-2.5 bg-slate-900 text-white rounded-full text-sm font-bold hover:bg-slate-800 transition-colors shadow-sm"
-        >
-          Join the Hub
-        </Link>
-      </div>
-    </motion.nav>
+        <ul className="hidden items-center gap-8 md:flex">
+          {LINKS.map((link) => (
+            <li key={link.href}>
+              <a
+                href={link.href}
+                className="inline-flex min-h-11 items-center text-sm font-medium text-primary-foreground/80 transition-colors duration-150 hover:text-primary-foreground"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </header>
   );
 }

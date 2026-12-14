@@ -5,11 +5,6 @@ import { Users } from "lucide-react";
 
 const TEAM_MEMBERS = [
   {
-    name: "Victor Mathias",
-    role: "President, SEES UNILAG",
-    img: "excos/mathias.jpg",
-  },
-  {
     name: "Akeem Jr Odebiyi",
     role: "Team Lead",
     img: "excos/akeem.jpg",
