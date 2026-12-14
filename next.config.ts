@@ -17,6 +17,15 @@ const nextConfig: NextConfig = {
       '/countdown', '/tasks/:path*', '/leaderboard/:path*', '/projects/:path*', '/jobs/:path*',
     ].map((source) => ({ source, destination: '/dashboard', permanent: false }));
   },
+  async rewrites() {
+    // The team image maker (SEES-Tech-Hub/volunteer-card) is a static site on Cloudflare Pages,
+    // built with basePath '/card'. Proxy it so it lives at tech.seesunilag.com/card.
+    const cardOrigin = 'https://volunteer-card.pages.dev';
+    return [
+      { source: '/card', destination: `${cardOrigin}/card/` },
+      { source: '/card/:path*', destination: `${cardOrigin}/card/:path*` },
+    ];
+  },
 };
 
 export default withSentryConfig(nextConfig, {
